@@ -1,1 +1,1 @@
-copyright www.mindflow.com 2008-2018
+copyright Ricky Fung 2008-2018 [但行好事，莫问前程]
