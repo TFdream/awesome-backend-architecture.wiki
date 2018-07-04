@@ -11,29 +11,23 @@
 * Mybatis
    * [Mybatis]()
 
-## FrameWork
-* Spring
-   * [Spring Framework]()
-   * [Spring Boot]()
-   * [Spring Cloud]()
-* Web框架
-   * [Spring Web MVC]()
-   * [Spring WebFlux]()
 
 ## 数据存储
-* [MySQL]()
+* MySQL
    * [MySQL索引]()
-* [Redis]()
-   * [Ch1]()
-* [MongoDB]()
-   * [Ch1]()
+* Redis
+   * [Redis 常用数据结构]()
+* MongoDB
+   * [MongoDB应用场景]()
+* HBase
+   * [Hbase]()
 
 ## Middleware
 * RPC框架
    * [阿里巴巴 dubbo]()
    * [新浪微博 motan]()
-   * [Google gRPC]()
    * [蚂蚁金服 sofa-rpc]()
+   * [Google gRPC]()
 
 * MQ
    * [RabbitMQ]()
@@ -44,10 +38,9 @@
 ## 微服务架构
 * Netflix OSS
    * Eureka
-   * 网关服务 Zuul 2
+   * Zuul
    * Ribbon
-   * 容错 Hystrix
-   * 分布式配置管理 Archaius
+   * Hystrix
    * Chaos Monkey
 
 * APM
@@ -61,12 +54,12 @@
 
 ## 开发工具
 * [Maven](https://maven.apache.org/)
-   * [Ch1]()
+   * [Maven安装]()
 * [Gradle](https://gradle.org/)
-   * [Ch1]()
+   * [Gradle]()
 * [Jenkins](https://jenkins.io/)
-   * [Ch1]()
+   * [Jenkins]()
 * [Sonar](https://www.sonarqube.org/)
-   * [Ch1]()
+   * [Sonar]()
 * [Git](https://git-scm.com/)
-   * [Ch1]()
+   * [Git]()
