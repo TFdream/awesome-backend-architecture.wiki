@@ -34,6 +34,17 @@
    * [Apache Kafka]()
    * [Apache ActiveMQ]()
    * [Apache RocketMQ]()
+* 配置中心
+   * [携程Apollo]()
+   * [百度Disconf]()
+* 数据一致性
+   * [2PC/3PC]()
+   * [Base理论]()
+   * [TCC]()
+* TCC分布式事务框架
+   * [tcc-transaction](https://github.com/changmingxie/tcc-transaction)
+   * [ByteTCC](https://github.com/liuyangming/ByteTCC)
+   * [hmily](https://github.com/yu199195/hmily)
 
 ## 微服务架构
 * Netflix OSS
